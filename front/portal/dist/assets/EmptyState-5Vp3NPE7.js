@@ -1,0 +1,1 @@
+import{d as s,r as o,o as a,c as n,b as c,_ as p}from"./index-CTNIaE4I.js";const _={class:"empty-state"},m=s({__name:"EmptyState",props:{message:{default:"暂无数据"}},setup(e){return(r,d)=>{const t=o("el-empty");return a(),n("div",_,[c(t,{description:e.message},null,8,["description"])])}}}),i=p(m,[["__scopeId","data-v-1e86aa77"]]);export{i as E};

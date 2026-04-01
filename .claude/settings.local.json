@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mvn --version)",
+      "Bash(where mvn:*)",
+      "Bash(cmd.exe /c 'mvn --version')",
+      "Bash(npx vite:*)",
+      "Bash(mvn -q -DskipTests spring-boot:run)",
+      "Bash(powershell -Command \"Get-ChildItem -File ''D:\\\\project\\\\sdsuanli\\\\market-ui\\\\index_files'' -Include *.png,*.jpg,*.jpeg | ForEach-Object { $name = $_Name -replace ''[^a-zA-Z0-9_.-]'',''_''; Copy-Item $_FullName ''D:\\\\project\\\\sdsuanli\\\\front\\\\src\\\\assets\\\\images\\\\'' -Destination \\(Join-Path ''D:\\\\project\\\\sdsuanli\\\\front\\\\src\\\\assets\\\\images'' $name\\) -Force }\")",
+      "Bash(cp \"D:/project/sdsuanli/market-ui/index_files/\"*.png \"D:/project/sdsuanli/front/src/assets/images/\")",
+      "Bash(cp \"D:/project/sdsuanli/market-ui/index_files/\"*.jpg \"D:/project/sdsuanli/front/src/assets/images/\")",
+      "Bash(cp \"D:/project/sdsuanli/market-ui/index_files/\"*.jpeg \"D:/project/sdsuanli/front/src/assets/images/\")",
+      "Bash(npx vue-tsc:*)",
+      "WebFetch(domain:www.sdsuanli.com)",
+      "Bash(for file:*)",
+      "Bash(do echo:*)",
+      "Read(//d/project/pm/**)",
+      "Bash(done)",
+      "Bash(head -5 \"D:/project/pm/prompt/ref/入驻企业信息-山东省一体化算力服务平台 \\(2026_3_29 16：21：16\\).html\")",
+      "Bash(ls -la \"D:\\\\project\\\\pm\\\\.claude\\\\plans\"\" 2>/dev/null; find /mnt/d/project/pm/.claude/plans/ -name \"*.md\" 2>/dev/null; find /mnt/c/Users/han/.claude/plans/ -name \"*.md \")",
+      "Read(//mnt/c/Users/han/.claude/**)",
+      "Read(//mnt/d/project/pm/.claude/**)",
+      "mcp__ide__getDiagnostics",
+      "Bash(ls:*)",
+      "Bash(mvn compile:*)",
+      "Bash(mvn:*)",
+      "Bash(\"E:/java-back/apache-maven-3.6.3/conf/repository/org/springframework/boot/spring-boot-starter-parent/2.7.18/_remote.repositories\")",
+      "Bash(findstr:*)",
+      "Bash(wc:*)",
+      "Bash(find /d/project/pm/front/ -type f -name *.vue -o -name *.ts)",
+      "Bash(find /d/project/pm/front/admin/src/ -type f -name *.vue -o -name *.ts)",
+      "Bash(npm install:*)"
+    ]
+  }
+}

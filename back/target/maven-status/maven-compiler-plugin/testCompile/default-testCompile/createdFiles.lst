@@ -1,0 +1,5 @@
+com\sdcp\SdcpApplicationTest.class
+com\sdcp\BCryptGenTest.class
+com\sdcp\module\product\controller\PortalProductControllerTest.class
+com\sdcp\module\auth\controller\AuthControllerTest.class
+com\sdcp\module\news\service\NewsServiceTest.class

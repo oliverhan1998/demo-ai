@@ -1,0 +1,19 @@
+:root {
+  --admin-primary: #409EFF;
+  --admin-sidebar-bg: #304156;
+  --admin-sidebar-text: #bfcbd9;
+  --admin-sidebar-active-bg: #263445;
+  --admin-sidebar-width: 220px;
+  --admin-header-height: 50px;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  color: #303133;
+  background: #f0f2f5;
+}
+
+// WangEditor styles
+.w-e-text-container { min-height: 300px !important; }
